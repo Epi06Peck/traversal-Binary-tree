@@ -19,6 +19,34 @@ void preOrder (BinaryTreeNode* root);
 void postOrder (BinaryTreeNode* root);
 void levelOrder(BinaryTreeNode* root);
 
+int main() {
+
+     BinaryTreeNode* root = new BinaryTreeNode("A");
+    root->left = new BinaryTreeNode("B");
+    root->right = new BinaryTreeNode("C");
+    root->left->left = new BinaryTreeNode("D");
+    root->left->right = new BinaryTreeNode("E");
+    root->right->right = new BinaryTreeNode("F");
+
+    cout << "In-order traversal: ";
+    inOrder(root);   // Expected: D B E A C F
+    cout << endl;
+
+    cout << "Pre-order traversal: ";
+    preOrder(root);  // Expected: A B D E C F
+    cout << endl;
+
+    cout << "Post-order traversal: ";
+    postOrder(root); // Expected: D E B F C A
+    cout << endl;
+
+    cout << "Level-order traversal: ";
+    levelOrder(root); // Expected: A B C D E F
+    cout << endl;
+
+    return 0;
+}
+
 void inOrder(BinaryTreeNode* root) {
     if (root == nullptr){
         return;
