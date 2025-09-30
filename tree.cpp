@@ -13,22 +13,18 @@ using namespace std;
     }
 };
 
-void inorder(BinaryTreeNode* root);
+void inOrder(BinaryTreeNode* root);
 
 
-int main () {
 
 
-    return 0; 
-}
-
-void inorder(BinaryTreeNode* root) {
+void inOrder(BinaryTreeNode* root) {
     if (root == nullptr){
         return;
     }
-    inorder(root->left);
+    inOrder(root->left);
     cout << root->data << " ";
-    inorder(root->right);
+    inOrder(root->right);
 }
 
 
