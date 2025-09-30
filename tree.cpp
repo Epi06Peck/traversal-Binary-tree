@@ -14,7 +14,7 @@ using namespace std;
 };
 
 void inOrder(BinaryTreeNode* root);
-
+void preOrder (BinaryTreeNode* root);
 
 
 
@@ -27,4 +27,11 @@ void inOrder(BinaryTreeNode* root) {
     inOrder(root->right);
 }
 
-
+void preOrder (BinaryTreeNode* root) {
+    if (root == nullptr){
+        return;
+    }
+    cout << root->data << " ";
+    preOrder(root->left);
+    preOrder(root->right);
+}
